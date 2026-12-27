@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+backups/
+*.dump
+node_modules/
+__pycache__/

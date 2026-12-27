@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self' https://ajoqbydgjhenfbttozeq.supabase.co wss://ajoqbydgjhenfbttozeq.supabase.co; object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="theme-color" content="#030405"><title>SiteWarrior Sales — Command Center</title>
+<meta name="description" content="Private SiteWarrior sales workspace.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="warframe.css">
+</head>
+<body class="spatial-shell">
+<header class="topbar"><div class="brand-area"><button class="brand plain" data-go="Overview"><span class="mark"><i></i><i></i><i></i></span><span><b>SITEWARRIOR</b><small>SALES COMMAND CENTER</small></span></button><button class="nav-launch iconbtn" id="navLaunch" aria-expanded="false" title="All modules" aria-label="All modules"><span class="ico" data-icon="panel"></span></button></div><button class="search" id="searchBtn"><span class="ico" data-icon="search"></span><span>Search leads, modules, actions</span><kbd>Ctrl K</kbd></button><div class="top-actions"><button class="iconbtn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme"><span class="ico" data-icon="theme"></span></button><button id="exit">Sign out</button><button class="avatar" data-go="Settings" title="Workspace settings">SW</button></div></header>
+<div class="shell">
+<aside id="sidebar"><div class="side-head"><span>WORKSPACE</span><button class="iconbtn" id="collapse" aria-label="Toggle navigation"><span class="ico" data-icon="panel"></span></button></div><nav id="nav"></nav><div class="side-bottom"><div class="connection"><span class="dot green"></span><div>Team database<small>Manual operations</small></div></div><button class="side-link" data-go="Settings"><span class="ico" data-icon="settings"></span><span>Workspace settings</span></button></div></aside>
+<main id="main" tabindex="-1"><div id="view"></div></main>
+</div>
+<footer class="bottom"><div class="foot-left"><span class="dot green"></span><span id="saveLabel">Connecting</span></div><div class="dock" id="dock"></div><div class="foot-right"><span id="clock"></span><button class="iconbtn" id="mobileNav" aria-label="Open navigation"><span class="ico" data-icon="menu"></span></button></div></footer>
+<div id="inspector" hidden></div>
+<dialog id="modal"><div id="modalContent"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<input type="file" id="importInput" accept=".csv,.json" hidden>
+<div id="gate"><form id="login"><h1>SiteWarrior Sales</h1><input required name="login" type="email" placeholder="Email" autocomplete="username"><input required type="password" name="password" placeholder="Password" autocomplete="current-password"><button class="primary">Sign in</button><p></p></form></div><script src="config.js"></script><script src="data.js"></script><script src="session.js"></script></body></html>
