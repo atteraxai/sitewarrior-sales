@@ -87,3 +87,7 @@ docker compose up -d --build --wait
 Node 24. Testy lokalne sprawdzają logikę, symulowane widoki i delty pojedynczych rekordów. Do rzeczywistej weryfikacji utwórz testowe konta admin, sales i viewer oraz zainicjalizuj CRM. Uruchom `node tests/live.mjs` przy ustawionych zmiennych SW_ADMIN_EMAIL/PASSWORD, SW_SALES_EMAIL/PASSWORD, SW_VIEWER_EMAIL/PASSWORD i SW_RUN_LIVE=yes. Test tworzy oraz usuwa dwa oznaczone rekordy i pozostawia ślad audytowy. Nie umieszczaj haseł w repozytorium. Sprawdź także dwa okna przeglądarki, wygaśnięcie sesji, uprawnienia, upload i backup/restore. Sama migracja SQL oraz integracja wymagają dostępu administracyjnego do Supabase.
 
 Stan podczas przygotowania: odpowiedź Auth health 200, klucz publishable aktywny; sw_snapshot nie istniało jeszcze w docelowej bazie (404). Brak uprawnień administracyjnych do zastosowania migracji oraz brak lokalnego Docker/PostgreSQL/Chromium. Nie oznacza to ukończonego wdrożenia produkcyjnego.
+
+## Myco research integration
+
+See [Myco runner setup](integrations/myco/README.md). Apply the additive `supabase/003_myco.sql` migration, run the rollback-only `supabase/004_myco_checks.sql`, and use the Myco console to issue an intake-only credential. Research is queued until a team member reviews it. No external messaging is enabled.

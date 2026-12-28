@@ -129,7 +129,7 @@ async function boot(){
   return
  }
  version=account.rev;baseline=structuredClone(account.body)
- for(const file of ['app','segments','warframe','operations','storage'])await new Promise((ok,no)=>{const s=document.createElement('script');s.src=file+'.js';s.onload=ok;s.onerror=no;document.body.append(s)})
+ for(const file of ['app','segments','warframe','operations','storage','myco'])await new Promise((ok,no)=>{const s=document.createElement('script');s.src=file+'.js';s.onload=ok;s.onerror=no;document.body.append(s)})
  $('#gate').hidden=true
  if(!account.body)commit()
  else $('#saveLabel').textContent=account.login+' · '+account.role
